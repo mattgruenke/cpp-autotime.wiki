@@ -1,6 +1,7 @@
 # Orders of Magnitude
 * Human hair width: 0.016 to 0.05 mm
 * Grain of sand: 0.06 to 2.0 mm
+* Thickness of a bank note: 0.11 mm
 * Earth diameter: 12742 km or 796.375 * 10^9 to 254.840 * 10^9 hairs
 * Burj Khalifa: 829.8 m or 51.863 * 10^6 to 16.596 * 10^6 hairs
 * Distance to the moon: 384.4 Mm
